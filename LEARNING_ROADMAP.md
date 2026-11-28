@@ -1,258 +1,174 @@
-=================================================================
+\# \[Your Name] — Six-Semester Learning Roadmap
 
 
 
-K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
+\*\*University:\*\* K.R. Mangalam University  
 
+\*\*Program:\*\* B.Tech CSE  
 
+\*\*Batch:\*\* 2024–28  
 
-=================================================================
+\*\*Current semester:\*\* \[Your current semester]  
 
+\*\*Chosen Semester 5 track:\*\* B
 
 
-SEMESTER 1 (Current) — FOUNDATIONS
 
+\## Starting Skill Levels
 
 
-\-----------------------------------------------------------------
 
+Rate each from 1 (No knowledge) to 4 (Advanced).
 
 
-Core Skills Python basics, Linux terminal, Git/GitHub, binary number systems
 
+| Area | Rating |
 
+|---|---:|
 
-Projects CSE103 Lab Portfolio, GitHub profile README
+| Python | 3 |
 
+| Linux / Bash | 2 |
 
+| Git / GitHub | 2 |
 
-Certifications HackerRank Python (Basic) — attempt before Semester 2 begins
+| DSA | 1 |
 
+| Databases | 1 |
 
+| Web development | 3 |
 
-Platforms HackerRank (30+ problems), freeCodeCamp intro LABs
 
 
+\## Personal Project Idea
 
-Weekly Habit 2–3 hours of self-study beyond scheduled lab hours
 
 
+I personally want to build a app personalise for everyone in which a person can store important details , files , images on a single app instead of storing it up on different locations
 
-SEMESTER 2 — CORE COMPUTER SCIENCE
 
 
+\## Mentor I Plan to Approach
 
-\-----------------------------------------------------------------
 
 
+Mr. Rajesh
 
-Core Skills Data Structures: arrays, linked lists, stacks, queues, trees
 
 
+\## Semester 1 — Foundations
 
-Languages Python OOP (classes, inheritance, file I/O), C++ basics
 
 
+\*\*University subjects:\*\* \[Add your actual Semester 1 subject names.]  
 
-Projects DSA Implementation Repository — code at least 5
+\*\*Skills:\*\* Python basics, Linux terminal, Git/GitHub, binary number systems  
 
+\*\*Project:\*\* CSE103 lab portfolio and GitHub profile README  
 
+\*\*Certification target:\*\* HackerRank Python (Basic)  
 
-data structures from scratch with README
+\*\*Weekly habit:\*\* 2–3 hours of self-study beyond scheduled lab hours
 
 
 
-Certifications NPTEL 'Introduction to Programming in Python' (if offered)
+\## Semester 2 — Core Computer Science
 
 
 
-Platforms LeetCode Easy (50 problems target), GeeksForGeeks DSA track
+\*\*University subjects:\*\* \[Add your actual Semester 2 subject names.]  
 
+\*\*Skills:\*\* Arrays, linked lists, stacks, queues, trees; Python OOP; C++ basics  
 
+\*\*Project:\*\* DSA repository with at least 5 data structures implemented from scratch  
 
-SEMESTER 3 — INTERMEDIATE
+\*\*Certification target:\*\* NPTEL Introduction to Programming in Python, if offered  
 
+\*\*Practice target:\*\* LeetCode Easy and GeeksForGeeks DSA
 
 
-\-----------------------------------------------------------------
 
+\## Semester 3 — Intermediate
 
 
-Core Skills Databases (MySQL, SQL joins, indexes),
 
+\*\*University subjects:\*\* \[Add your actual Semester 3 subject names.]  
 
+\*\*Skills:\*\* MySQL, SQL joins and indexes, HTML, CSS, JavaScript, DBMS, networks, operating systems  
 
-Web basics (HTML + CSS + JavaScript)
+\*\*Project:\*\* Student Record Management System using Python and MySQL  
 
+\*\*Certification target:\*\* Google IT Support Certificate (audit option)
 
 
-Theory DBMS, Computer Networks, Operating Systems concepts
 
+\## Semester 4 — Intermediate-Advanced
 
 
-Projects Student Record Management System (Python + MySQL)
 
+\*\*University subjects:\*\* \[Add your actual Semester 4 subject names.]  
 
+\*\*Skills:\*\* Flask or Django, REST APIs, algorithms, software engineering  
 
-Certifications Google IT Support Certificate (Coursera — free to audit)
+\*\*Project:\*\* Full-stack mini-project, such as a task manager using Flask and SQLite  
 
+\*\*Certification target:\*\* AWS Cloud Practitioner Essentials
 
 
-Platforms HackerRank SQL track, freeCodeCamp Responsive Web Design cert
 
+\## Semester 5 — Specialisation
 
 
-SEMESTER 4 — INTERMEDIATE-ADVANCED
 
+\*\*University subjects:\*\* \[Add your actual Semester 5 subject names.]  
 
+\*\*Chosen track:\*\* \[A, B, C, or D — track name and why you chose it]  
 
-\-----------------------------------------------------------------
+\*\*Track skills:\*\* \[List skills relevant to your chosen track.]  
 
+\*\*Projects:\*\* Build 2 projects related to your specialisation, with documentation and demos  
 
+\*\*Internship goal:\*\* Start applying and networking  
 
-Core Skills Web framework (Flask or Django), REST API development
+\*\*Certification target:\*\* \[Choose a certification related to your track.]
 
 
 
-Theory Design \& Analysis of Algorithms, Software Engineering
+\## Semester 6 — Industry Ready
 
 
 
-Projects Full-stack mini-project:
+\*\*University subjects:\*\* \[Add your actual Semester 6 subject names.]  
 
+\*\*Capstone:\*\* Major team project with a faculty or industry mentor  
 
+\*\*Resume and portfolio:\*\* Highlight projects, internship experience, and certifications  
 
-e.g. Task Manager App (Flask + SQLite + HTML/CSS)
+\*\*Preparation:\*\* Practice DSA and mock interviews  
 
+\*\*Goal:\*\* Be prepared for placement opportunities or further study
 
 
-Certifications AWS Cloud Practitioner Essentials (free on AWS Skill Builder)
 
 
 
-Platforms LeetCode Medium (30 problems target), HackerRank Problem Solving
+\## Semester Milestone Summary
 
 
 
-SEMESTER 5 — SPECIALISATION (choose your track from Step 1)
+| Semester | Theme | Key deliverable | Certification target |
 
+|---|---|---|---|
 
+| 1 | Foundations | CSE103 lab portfolio and GitHub profile | HackerRank Python Basic |
 
-\-----------------------------------------------------------------
+| 2 | Core CS | DSA repository with 5 structures | NPTEL Python, if offered |
 
+| 3 | Intermediate | Student Record Management System | Google IT Support (audit) |
 
+| 4 | Intermediate+ | Full-stack mini web application | AWS Cloud Practitioner |
 
-Track A: React.js, Node.js, MongoDB, Docker basics, REST + GraphQL APIs
+| 5 | Specialisation | 2 domain projects and internship goal | Track-specific certification |
 
-
-
-Track B: NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
-
-
-
-Track C: Ethical hacking basics, TryHackMe rooms, Wireshark, Linux hardening
-
-
-
-Track D: Docker, GitHub Actions CI/CD, Linux admin, AWS core services
-
-
-
-Projects 2 specialisation projects with live demo and full documentation
-
-
-
-Internship Target a 2-month summer internship
-
-
-
-(start applying and networking in Semester 4)
-
-
-
-Certifications Track-specific certification:
-
-
-
-Track A: Meta Front-End Developer (Coursera)
-
-
-
-Track B: TensorFlow Developer Certificate
-
-
-
-Track C: CompTIA Security+ (study), CEH (study)
-
-
-
-Track D: AWS Solutions Architect Associate
-
-
-
-SEMESTER 6 — INDUSTRY READY
-
-
-
-\-----------------------------------------------------------------
-
-
-
-Capstone Major team project (3–4 members) with industry or faculty mentor
-
-
-
-Resume 2-page version: 3+ projects, 1 internship, key certifications
-
-
-
-Portfolio GitHub: 5+ pinned repos | LinkedIn: 300+ connections
-
-
-
-Placement Campus drives begin — target companies matched to specialisation
-
-
-
-DSA LeetCode 100+ problems (Easy + Medium mix), mock interviews
-
-
-
-Goal Placement offer or confirmed off-campus opportunity before graduation
-
-
-
-=================================================================
-
-
-
-KEY MILESTONES TIMELINE
-
-
-
-=================================================================
-
-
-
-End of Sem 1 : GitHub profile live, HackerRank Python Basic cert, 1 lab repo
-
-
-
-End of Sem 2 : 50 LeetCode Easy solved, 1 DSA project, Python OOP confident
-
-
-
-End of Sem 3 : Full web presence, SQL cert, 1 database project
-
-
-
-End of Sem 4 : First internship application sent, AWS cert, 1 full-stack project
-
-
-
-End of Sem 5 : Internship complete, 2 specialisation projects, portfolio polished
-
-
-
-End of Sem 6 : Placement secured or strong offers in hand
+| 6 | Industry Ready | Capstone project and placement preparation | Portfolio complete |
 
