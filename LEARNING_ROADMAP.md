@@ -1,4 +1,4 @@
-\# \[Your Name] — Six-Semester Learning Roadmap
+\# \Aditya Chauhan — Six-Semester Learning Roadmap
 
 
 
